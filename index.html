@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hallo Guinar by Cheikh - Vente et Livraison de Poulets Frais</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="chicken-head-logo">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 20 C30 20, 20 35, 20 50 C20 65, 30 80, 50 80 C70 80, 80 65, 80 50 C80 35, 70 20, 50 20 Z" fill="#FFFF00" stroke="#000" stroke-width="2"/>
+                            <circle cx="35" cy="45" r="8" fill="#000"/>
+                            <circle cx="65" cy="45" r="8" fill="#000"/>
+                            <path d="M45 55 Q50 60, 55 55" stroke="#000" stroke-width="2" fill="none"/>
+                            <path d="M25 35 C15 30, 10 35, 15 45" stroke="#FFFF00" stroke-width="3" fill="none"/>
+                            <path d="M75 35 C85 30, 90 35, 85 45" stroke="#FFFF00" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <span>Hallo Guinar</span>
+                </div>
+                <div class="contact-info">
+                    <a href="tel:+221781727312" class="phone">
+                        <i class="fas fa-phone"></i>
+                        +221 78 172 73 12
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">HALLO GUINAR</h1>
+                    <h2 class="hero-subtitle">Vente et Livraison</h2>
+                    <p class="hero-description">Poulets frais disponibles à Dakar</p>
+                    <div class="hero-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+221 78 172 73 12</span>
+                    </div>
+                    <button class="cta-button" onclick="scrollToProducts()">
+                        <i class="fas fa-shopping-cart"></i>
+                        Commander maintenant
+                    </button>
+                </div>
+                <div class="hero-images">
+                    <div class="chicken-image">
+                        <i class="fas fa-drumstick-bite chicken-icon"></i>
+                    </div>
+                    <div class="delivery-image">
+                        <i class="fas fa-motorcycle delivery-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Nos Poulets Frais</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Poulet 1.8kg</h3>
+                        <div class="product-price">3500 FCFA</div>
+                        <div class="product-controls">
+                            <div class="quantity-selector">
+                                <button class="quantity-btn minus" onclick="updateQuantity(1, -1)">-</button>
+                                <input type="number" class="quantity-input" id="quantity-1" value="0" min="0" readonly>
+                                <button class="quantity-btn plus" onclick="updateQuantity(1, 1)">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart(1, 'Poulet 1.8kg', 3500)">
+                                <i class="fas fa-cart-plus"></i>
+                                Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Poulet 2kg</h3>
+                        <div class="product-price">4000 FCFA</div>
+                        <div class="product-controls">
+                            <div class="quantity-selector">
+                                <button class="quantity-btn minus" onclick="updateQuantity(2, -1)">-</button>
+                                <input type="number" class="quantity-input" id="quantity-2" value="0" min="0" readonly>
+                                <button class="quantity-btn plus" onclick="updateQuantity(2, 1)">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart(2, 'Poulet 2kg', 4000)">
+                                <i class="fas fa-cart-plus"></i>
+                                Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Poulet 2.5kg</h3>
+                        <div class="product-price">4500 FCFA</div>
+                        <div class="product-controls">
+                            <div class="quantity-selector">
+                                <button class="quantity-btn minus" onclick="updateQuantity(3, -1)">-</button>
+                                <input type="number" class="quantity-input" id="quantity-3" value="0" min="0" readonly>
+                                <button class="quantity-btn plus" onclick="updateQuantity(3, 1)">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart(3, 'Poulet 2.5kg', 4500)">
+                                <i class="fas fa-cart-plus"></i>
+                                Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section" id="cart">
+        <div class="container">
+            <h2 class="section-title">Votre Panier</h2>
+            <div class="cart-content">
+                <div class="cart-items" id="cartItems">
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Votre panier est vide</p>
+                    </div>
+                </div>
+                <div class="cart-summary">
+                    <div class="cart-totals">
+                        <div class="total-row">
+                            <span>Sous-total:</span>
+                            <span id="subtotal">0 FCFA</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Livraison:</span>
+                            <span id="delivery">2000 FCFA</span>
+                        </div>
+                        <div class="total-row delivery-info">
+                            <small>Livraison gratuite à partir de 4 poulets</small>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total:</span>
+                            <span id="grandTotal">2000 FCFA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-form-section" id="orderForm">
+        <div class="container">
+            <h2 class="section-title">Finaliser votre Commande</h2>
+            <form class="order-form" id="orderFormElement">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Téléphone *</label>
+                        <input type="tel" id="telephone" name="telephone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adresse">Adresse de livraison *</label>
+                        <input type="text" id="adresse" name="adresse" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dateLivraison">Date de livraison souhaitée *</label>
+                        <input type="date" id="dateLivraison" name="dateLivraison" required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="whatsapp-btn" onclick="sendToWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                        Confirmer sur WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Hallo Guinar by Cheikh</h3>
+                    <p>Disponible à Dakar</p>
+                </div>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+221 78 172 73 12</span>
+                    </div>
+                    <a href="https://wa.me/+221781727312" class="whatsapp-footer" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Commander sur WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hallo Guinar by Cheikh. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
